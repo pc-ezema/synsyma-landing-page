@@ -3,24 +3,26 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Synsyma | Trusted home services in Canada, the US and the UK</title>
+<title>Synsyma | Trusted facility services</title>
 <meta name="description" content="Book cleaning, repairs, outdoor work and more from vetted contractors. Download the Synsyma app, or apply to join as a contractor." />
-<meta name="theme-color" content="#04143B" />
-<meta property="og:title" content="Synsyma: trusted home services" />
+<meta name="theme-color" content="#011751" />
+<meta property="og:title" content="Synsyma: trusted facility services" />
 <meta property="og:description" content="Book cleaning, repairs, outdoor work and more from vetted contractors in Canada, the US and the UK." />
 <meta property="og:type" content="website" />
 <meta property="og:image" content="img/lawn.webp" />
-<link rel="icon" type="image/png" href="img/favicon.png" />
+<link rel="icon" href="img/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32x32.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@500;600;700&display=swap" rel="stylesheet" />
 <script>document.documentElement.classList.remove('no-js')</script>
-<!-- <base href="http://localhost/synsyma/site/"> -->
-<base href="https://synsyma.com">
+<base href="http://localhost/synsyma/site/">
+<!-- <base href="https://synsyma.com"> -->
 <style>
 :root {
-  --navy: #04143B; --navy2: #0a2160; --blue: #0066FF; --cyan: #00C2FF; --lime: #8EF500; --emerald: #00B32C;
-  --page: #f5f8fd; --line: rgba(4, 20, 59, 0.12); --text: #04143B; --dim: rgba(4, 20, 59, 0.74); --mute: rgba(4, 20, 59, 0.62);
+  --navy: #011751; --navy2: #0a2160; --blue: #0066FF; --cyan: #00C2FF; --lime: #8EF500; --emerald: #00B32C;
+  --page: #f5f8fd; --line: rgba(4, 20, 59, 0.12); --text: #011751; --dim: rgba(4, 20, 59, 0.74); --mute: rgba(4, 20, 59, 0.62);
   --danger: #d92d4a; --font: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif; --display: 'Sora', 'Manrope', system-ui, sans-serif;
   --head-h: 72px;
 }
@@ -100,7 +102,7 @@ p { margin: 0; }
 .m-card > div:last-child { padding: 10px 10px 9px; }
 .m-pill { display: inline-block; padding: 2px 8px; font-size: 8px; font-weight: 700; color: var(--blue); background: #e6f0fe; border-radius: 5px; }
 .m-card b { display: block; margin-top: 4px; font-size: 11.5px; } .m-card i { display: block; font-style: normal; font-weight: 800; font-size: 11px; margin-top: 2px; }
-.m-banner { padding: 14px; color: #fff; background: linear-gradient(135deg, #04143B, #0a2a7a); border-radius: 12px; }
+.m-banner { padding: 14px; color: #fff; background: linear-gradient(135deg, #011751, #0a2a7a); border-radius: 12px; }
 .m-banner span { display: inline-block; padding: 2px 8px; font-size: 8px; font-weight: 800; background: #e8423a; border-radius: 4px; }
 .m-banner b { display: block; margin: 6px 0 2px; font: 700 20px var(--display); } .m-banner small { font-size: 9px; opacity: .85; }
 .chip { position: absolute; display: flex; align-items: center; gap: 10px; padding: 11px 15px; font-size: 13.5px; font-weight: 700; color: var(--navy); background: #fff; border-radius: 16px; box-shadow: 0 24px 44px -18px rgba(0, 0, 0, .6); animation: bob 6s ease-in-out infinite; }
@@ -171,6 +173,18 @@ section { padding: 88px 0; }
 .contact.wa .ico { background: linear-gradient(135deg, var(--emerald), #5fd400); }
 .contact small { display: block; font-size: 13px; color: var(--mute); } .contact strong { display: block; font-size: 16.5px; overflow-wrap: anywhere; }
 .contact-note { margin-top: 22px; color: var(--dim); }
+.socials { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 26px; }
+.socials[hidden] { display: none; }
+.socials .follow { font-weight: 700; color: var(--dim); margin-right: 4px; }
+.socials a { display: grid; place-items: center; width: 46px; height: 46px; border-radius: 14px; background: #fff; border: 1px solid var(--line); color: var(--navy); text-decoration: none; transition: transform .2s, color .2s, box-shadow .2s; }
+.socials a:hover { transform: translateY(-3px); color: var(--blue); box-shadow: 0 18px 34px -22px rgba(0, 102, 255, .6); }
+.socials a svg { width: 20px; height: 20px; }
+.socials a.txt { width: auto; padding: 0 16px; font-weight: 700; font-size: 14.5px; white-space: nowrap; }
+.foot .socials { margin-top: 18px; gap: 10px; }
+.foot .socials a { width: 38px; height: 38px; border-radius: 11px; background: rgba(255, 255, 255, .08); border-color: rgba(255, 255, 255, .16); color: rgba(255, 255, 255, .85); font-size: 13.5px; }
+.foot .socials a:hover { background: rgba(255, 255, 255, .18); color: #fff; text-decoration: none; }
+.foot .socials a svg { width: 17px; height: 17px; }
+.foot .socials a.txt { width: auto; padding: 0 12px; line-height: 1; }
 
 .del { background: #fff; border-top: 1px solid var(--line); }
 .del-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: 48px; }
@@ -218,7 +232,7 @@ footer { color: rgba(255, 255, 255, .72); background: var(--navy); }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .chip { animation: none; } .rv { opacity: 1; transform: none; transition: none; } }
 
 
-.logo { display: block; width: 38px; height: 38px; object-fit: contain; filter: drop-shadow(0 4px 10px rgba(0, 0, 0, .35)); }
+.logo { display: block; width: 200px; object-fit: contain; filter: drop-shadow(0 4px 10px rgba(0, 0, 0, .35)); }
 /* mascots */
 .mascot { position: absolute; z-index: 3; bottom: 0; height: auto; filter: drop-shadow(0 22px 28px rgba(0, 0, 0, .5)); pointer-events: none; }
 .m-clean { left: -9%; width: 218px; } .m-handy { right: -8%; width: 232px; }
@@ -249,6 +263,19 @@ footer { color: rgba(255, 255, 255, .72); background: var(--navy); }
   .c1 { left: -4px; } .c2 { right: -4px; top: 14%; }
 }
 
+/* ---------- training ---------- */
+.tr-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 20px; }
+.tr-card { display: flex; flex-direction: column; overflow: hidden; background: #fff; border: 1px solid var(--line); border-radius: 22px; transition: transform .2s, box-shadow .2s; }
+.tr-card:hover { transform: translateY(-3px); box-shadow: 0 28px 50px -30px rgba(0, 102, 255, .5); }
+.tr-media { position: relative; display: block; width: 100%; aspect-ratio: 16 / 9; padding: 0; border: 0; background: #0b1a45; cursor: pointer; }
+.tr-media img, .tr-media iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; object-fit: cover; }
+.tr-play { position: absolute; inset: 0; display: grid; place-items: center; background: linear-gradient(180deg, transparent 40%, rgba(4, 20, 59, .45)); }
+.tr-play span { display: grid; place-items: center; width: 62px; height: 62px; color: var(--navy); background: var(--lime); border-radius: 50%; box-shadow: 0 12px 28px -8px rgba(0, 0, 0, .55); transition: transform .2s; }
+.tr-media:hover .tr-play span { transform: scale(1.08); }
+.tr-play svg { width: 26px; height: 26px; margin-left: 3px; }
+.tr-body { padding: 18px 20px 22px; }
+.tr-body h3 { font-size: 18px; margin-bottom: 6px; } .tr-body p { color: var(--dim); font-size: 15px; }
+
 /* ---------- form ---------- */
 .apply { background: linear-gradient(180deg, var(--page), #e8f0fc); }
 .panel { max-width: 780px; margin-inline: auto; padding: 32px; background: #fff; border: 1px solid var(--line); border-radius: 24px; box-shadow: 0 30px 60px -40px rgba(4, 20, 59, .45); }
@@ -262,13 +289,22 @@ input:focus, select:focus, textarea:focus { outline: 0; border-color: var(--blue
 .row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
 .row3 { display: grid; grid-template-columns: 1.1fr 1.2fr .9fr; gap: 14px; }
 fieldset { margin: 0; padding: 0; border: 0; min-width: 0; }
+.addr-list { list-style: none; margin: 6px 0 0; padding: 4px; border: 1.5px solid var(--line); border-radius: 12px; background: #fff; max-height: 260px; overflow-y: auto; box-shadow: 0 8px 24px rgba(10,20,40,.08); }
+.addr-list li { padding: 10px 12px; border-radius: 8px; cursor: pointer; font-size: 15px; line-height: 1.4; }
+.addr-list li.on, .addr-list li:hover { background: rgba(0,102,255,.08); }
+.addr-list li.note { cursor: default; color: var(--mute); }
 .err { margin-top: 6px; font-size: 13.5px; color: #b4233d; }
 .hint { margin-top: 6px; font-size: 13.5px; color: var(--mute); }
 .seg { display: inline-flex; gap: 4px; padding: 4px; background: rgba(4, 20, 59, .06); border-radius: 12px; }
 .seg label { margin: 0; }
 .seg input { position: absolute; opacity: 0; }
 .seg span { display: block; padding: 10px 20px; font-weight: 700; color: var(--dim); border-radius: 9px; cursor: pointer; }
-.seg input:checked + span { color: var(--text); background: #fff; box-shadow: 0 1px 3px rgba(4, 20, 59, .16); }
+.seg { padding: 5px; background: rgba(4, 20, 59, .08); }
+.seg span { transition: background .2s, color .2s, box-shadow .2s; }
+.seg label:nth-child(1) span:hover { color: var(--blue); background: rgba(0, 102, 255, .1); }
+.seg label:nth-child(2) span:hover { color: #008a22; background: rgba(0, 179, 44, .12); }
+.seg label:nth-child(1) input:checked + span { color: #fff; background: linear-gradient(120deg, var(--blue) 30%, #0a8bff); box-shadow: 0 8px 20px -8px rgba(0, 102, 255, .85); }
+.seg label:nth-child(2) input:checked + span { color: var(--navy); background: linear-gradient(120deg, var(--emerald), #5fd400); box-shadow: 0 8px 20px -8px rgba(0, 179, 44, .85); }
 .seg input:focus-visible + span { outline: 3px solid var(--cyan); }
 .chips { display: flex; flex-wrap: wrap; gap: 8px; }
 .chips label { margin: 0; }
@@ -276,6 +312,8 @@ fieldset { margin: 0; padding: 0; border: 0; min-width: 0; }
 .chips span { display: block; padding: 8px 16px; font-weight: 600; font-size: 14.5px; color: var(--dim); background: #fff; border: 1.5px solid var(--line); border-radius: 999px; cursor: pointer; }
 .chips input:checked + span { color: #fff; background: var(--navy); border-color: var(--navy); }
 .chips input:focus-visible + span { outline: 3px solid var(--cyan); }
+.chips .sh { font-weight: 500; opacity: .8; }
+[hidden] { display: none !important; }
 .area { display: grid; grid-template-columns: 1fr 1.2fr auto; gap: 8px; margin-bottom: 8px; }
 .x { width: 48px; font-size: 20px; color: var(--mute); background: #fff; border: 1.5px solid var(--line); border-radius: 12px; cursor: pointer; }
 .docs { display: grid; gap: 10px; margin: 0; padding: 0; list-style: none; }
@@ -366,12 +404,14 @@ fieldset { margin: 0; padding: 0; border: 0; min-width: 0; }
 
 <header class="site-head" id="head">
   <div class="wrap nav">
-    <a class="brand" href="#top" aria-label="Synsyma home"><img src="img/logo.png" width="38" height="38" alt="" class="logo" /> Synsyma</a>
+    <a class="brand" href="#top" aria-label="Synsyma home"><img src="img/logo.png" width="200" alt="Synsyma" class="logo" /></a>
     <button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
     <ul class="menu" id="menu">
-      <li><a href="#services">Services</a></li>
+      <li><a href="#how">How it works</a></li>
+      <li><a href="training.html">Training</a></li>
+      <li><a href="#services">Work we offer</a></li>
       <li><a href="#about">About us</a></li>
-      <li><a href="#download">Download app</a></li>
+      <li><a href="#download">Get the app</a></li>
       <li><a href="#contact">Contact us</a></li>
       <li><a class="btn btn-lime" href="#join">Apply to join</a></li>
     </ul>
@@ -383,14 +423,14 @@ fieldset { margin: 0; padding: 0; border: 0; min-width: 0; }
   <div class="hero">
     <div class="wrap hero-grid">
       <div>
-        <span class="eyebrow">Home services, made simple</span>
-        <h1>Trusted help for your home, <em>booked in minutes.</em></h1>
-        <p class="lead">Cleaning, repairs, outdoor work and more from vetted contractors across Canada, the United States and the United Kingdom. Choose a service, see the price, and book from your phone.</p>
-        <div class="stores ">
-          <a class="store" data-store="ios" href="#download" aria-label="Download on the App Store"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10.5 18.5h3"/></svg><span><small>Download on the</small><strong>App Store</strong></span></a>
-          <a class="store" data-store="android" href="#download" aria-label="Get it on Google Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.9l14-8.5a1 1 0 0 0 0-1.8l-14-8.5A1 1 0 0 0 5 3.5z" fill="url(#pg)"/><defs><linearGradient id="pg" x1="5" y1="3" x2="21" y2="21" gradientUnits="userSpaceOnUse"><stop stop-color="#00C2FF"/><stop offset=".5" stop-color="#8EF500"/><stop offset="1" stop-color="#FFC400"/></linearGradient></defs></svg><span><small>Get it on</small><strong>Google Play</strong></span></a>
+        <span class="eyebrow">Now accepting contractors</span>
+        <h1>Steady home-service work, <em>on your own schedule.</em></h1>
+        <p class="lead">Cleaners, handymen, outdoor and repair pros across Canada, the United States and the United Kingdom: apply once, choose the services, area and shifts you want, and we match you with customers.</p>
+        <div class="stores">
+          <a class="btn btn-lime" href="#join">Apply to join</a>
+          <a class="btn btn-ghost" href="#how">How it works</a>
         </div>
-        <p class="hero-note">Do the work yourself or run a company? <a href="#join">Apply to join as a contractor</a></p>
+        <p class="hero-note">Looking to book a service instead? <a href="#download">Get the Synsyma app</a></p>
       </div>
       <div class="stage">
         <div class="glow"></div>
@@ -411,75 +451,17 @@ fieldset { margin: 0; padding: 0; border: 0; min-width: 0; }
 
   <div class="strip"><div class="wrap"><ul>
     <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg> Canada, the US and the UK</li>
-    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="m9 12 2 2 4-4"/></svg> Contractors reviewed by hand</li>
-    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 10h18"/></svg> Pay securely in the app</li>
-    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg> Support in the app</li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="m9 12 2 2 4-4"/></svg> Companies and individuals welcome</li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 10h18"/></svg> Paid for the jobs you complete</li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg> A real team to back you up</li>
   </ul></div></div>
-
-  <!-- ============ SERVICES ============ -->
-  <section id="services" aria-labelledby="services-h">
-    <div class="wrap">
-      <div class="head rv"><span class="kicker">Services</span><h2 id="services-h">Everything your home needs, in one app</h2><p>Browse by category, compare Premium and Regular options, and see the price before you book.</p></div>
-      <div class="svc-grid" id="svc-grid" aria-live="polite"></div>
-    </div>
-  </section>
-
-  <!-- ============ HOW IT WORKS ============ -->
-  <section class="how" id="how" aria-labelledby="how-h">
-    <div class="wrap">
-      <div class="head center rv"><span class="kicker">How it works</span><h2 id="how-h">From tap to done in four steps</h2></div>
-      <ol class="steps">
-        <li class="rv"><h3>Pick a service</h3><p>Browse categories or search for exactly what you need.</p></li>
-        <li class="rv"><h3>Choose your option</h3><p>Compare Premium and Regular, with the price clearly shown.</p></li>
-        <li class="rv"><h3>Book and pay</h3><p>Choose a time and pay securely in the app.</p></li>
-        <li class="rv"><h3>We match a contractor</h3><p>Our team assigns a reviewed contractor and you can chat with us any time.</p></li>
-      </ol>
-    </div>
-  </section>
-
-  <!-- ============ ABOUT ============ -->
-  <section id="about" aria-labelledby="about-h">
-    <div class="wrap">
-      <div class="about-grid">
-        <div class="rv">
-          <div class="head"><span class="kicker">About us</span><h2 id="about-h">Home services you can actually rely on</h2></div>
-          <div class="about-copy" style="margin-top:18px;color:var(--dim);font-size:17px">
-            <p>Synsyma connects people who need work done at home or at the office with contractors who do it well.</p>
-            <p>We review every contractor by hand, show the price up front, and keep a real team on hand to help when something needs sorting out.</p>
-            <p>We serve customers in Canada, the United States and the United Kingdom, with more services added all the time.</p>
-          </div>
-        </div>
-        <figure class="about-img rv"><img src="img/lawn.webp" width="1200" height="960" loading="lazy" decoding="async" alt="A Synsyma contractor mowing a neat lawn in front of a house" /><figcaption>Cleaning, repairs, outdoors and more</figcaption></figure>
-      </div>
-      <div class="vals3"><div class="val rv"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="m9 12 2 2 4-4"/></svg></span><div><h3>Reviewed contractors</h3><p>Companies and individuals are checked by our team before they take a booking.</p></div></div><div class="val rv"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.4"/></svg></span><div><h3>Clear pricing</h3><p>Prices are shown in the app, with Premium and Regular options side by side.</p></div></div><div class="val rv"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></span><div><h3>Real support</h3><p>Message our team in the app, or call or email us whenever you need a hand.</p></div></div></div>
-    </div>
-  </section>
-
-  <!-- ============ DOWNLOAD ============ -->
-  <section class="dl-band" id="download" aria-labelledby="dl-h">
-    <div class="wrap dl-grid">
-      <div class="rv">
-        <div class="head"><span class="kicker">Download the app</span><h2 id="dl-h">Your home services, in your pocket</h2><p>Get the Synsyma app on your phone to browse services, book and chat with our team.</p></div>
-        <div class="stores ">
-          <a class="store" data-store="ios" href="#download" aria-label="Download on the App Store"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10.5 18.5h3"/></svg><span><small>Download on the</small><strong>App Store</strong></span></a>
-          <a class="store" data-store="android" href="#download" aria-label="Get it on Google Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.9l14-8.5a1 1 0 0 0 0-1.8l-14-8.5A1 1 0 0 0 5 3.5z" fill="url(#pg)"/><defs><linearGradient id="pg" x1="5" y1="3" x2="21" y2="21" gradientUnits="userSpaceOnUse"><stop stop-color="#00C2FF"/><stop offset=".5" stop-color="#8EF500"/><stop offset="1" stop-color="#FFC400"/></linearGradient></defs></svg><span><small>Get it on</small><strong>Google Play</strong></span></a>
-        </div>
-      </div>
-      <div class="dl-art"><img class="mascot m-dl" src="img/cleaner.webp" width="584" height="900" loading="lazy" alt="" /><div class="phone" aria-hidden="true"><div class="screen"><div class="notch"></div><div class="m-top"><span class="m-av"></span><span class="m-bell"></span></div>
-          <div class="m-h">What Services are you<br>looking for?</div>
-          <div class="m-search">&#128269;&nbsp; Search...</div>
-          <p class="m-sec">Category</p>
-          <div class="m-cats"><div class="m-cat"><span class="m-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8z"/><path d="M19 15l.9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9z"/></svg></span>Cleaning &amp; Sanitation</div><div class="m-cat"><span class="m-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18v3h3l6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg></span>Technical &amp; Repairs</div><div class="m-cat"><span class="m-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></span>Property Upkeep</div><div class="m-cat"><span class="m-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.4"/></svg></span>More</div></div></div></div></div>
-    </div>
-  </section>
 
   <!-- ============ JOIN ============ -->
   <section id="join" aria-labelledby="join-h">
     <div class="wrap join-grid">
       <div class="head rv">
-        <span class="kicker">For contractors</span>
         <h2 id="join-h">Apply to join Synsyma</h2>
-        <p>Companies and individuals welcome. Apply once and we match you with jobs in your area.</p>
+        <p>Companies and individuals welcome. Apply once, choose your services, area and shifts, and we match you with jobs.</p>
         <ul class="checks">
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span><strong>Review by a real person.</strong> We check every application, including a government-approved ID and a background check, and any insurance or licence.</span></li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span><strong>Matched by area and service.</strong> We assign bookings based on your services, area and availability, and confirm with you directly.</span></li>
@@ -509,6 +491,14 @@ fieldset { margin: 0; padding: 0; border: 0; min-width: 0; }
           </div>
 
           <div><label for="country">Country</label><select id="country" name="country"><option value="CA">Canada</option><option value="US">United States</option><option value="GB">United Kingdom</option></select></div>
+          <div id="addr-find">
+            <label for="addr_search">Find your address <span class="hint" style="display:inline">(optional)</span></label>
+            <div style="position:relative">
+              <input id="addr_search" type="text" maxlength="120" autocomplete="off" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="addr-list" placeholder="Start typing your street address" />
+              <ul id="addr-list" class="addr-list" role="listbox" aria-label="Address suggestions" hidden></ul>
+            </div>
+            <p class="hint" id="addr-hint">Pick a result to fill in the fields below. Suggestions by <a href="https://www.geoapify.com/" target="_blank" rel="noopener noreferrer">Geoapify</a>.</p>
+          </div>
           <div><label for="address_line1">Street address</label><input id="address_line1" name="address_line1" type="text" maxlength="160" autocomplete="address-line1" /><p class="err" data-err="address_line1"></p></div>
           <div class="row3">
             <div><label for="city">City</label><input id="city" name="city" type="text" maxlength="80" autocomplete="address-level2" /><p class="err" data-err="city"></p></div>
@@ -524,11 +514,22 @@ fieldset { margin: 0; padding: 0; border: 0; min-width: 0; }
           </fieldset>
 
           <fieldset>
-            <legend>Where you work <span class="opt">(optional)</span></legend>
+            <legend>Where would you like to work? <span class="opt">(optional)</span></legend>
             <div id="areas"></div>
             <button type="button" class="btn btn-small" id="add-area">Add an area</button>
             <p class="err" data-err="areas"></p>
-            <p class="hint">Leave the city empty to cover the whole province or state.</p>
+            <p class="hint">Choose the province or state, then type the city you would like to work in. Leave the city empty to cover the whole province or state.</p>
+          </fieldset>
+
+          <fieldset id="shifts-box" hidden>
+            <legend>Part-time shifts you can work</legend>
+            <div class="chips" id="shift-chips">
+              <label><input type="checkbox" name="shift" value="morning" /><span>Morning shift<small class="sh"> 7:00 AM – 3:00 PM</small></span></label>
+              <label><input type="checkbox" name="shift" value="evening" /><span>Evening shift<small class="sh"> 3:00 PM – 11:00 PM</small></span></label>
+              <label><input type="checkbox" name="shift" value="overnight" /><span>Overnight shift<small class="sh"> 11:00 PM – 7:00 AM</small></span></label>
+            </div>
+            <p class="err" data-err="shifts"></p>
+            <p class="hint">Choose every shift you are available for.</p>
           </fieldset>
 
           <div><label for="about">About you <span class="opt">(optional)</span></label><textarea id="about" name="about" rows="3" maxlength="1000"></textarea></div>
@@ -572,12 +573,72 @@ fieldset { margin: 0; padding: 0; border: 0; min-width: 0; }
     </div>
   </section>
 
+
+  <!-- ============ HOW IT WORKS ============ -->
+  <section class="how" id="how" aria-labelledby="how-h">
+    <div class="wrap">
+      <div class="head center rv"><span class="kicker">How it works</span><h2 id="how-h">From application to first job in four steps</h2></div>
+      <ol class="steps">
+        <li class="rv"><h3>Apply online</h3><p>Tell us about you or your company, the services you offer and where you want to work.</p></li>
+        <li class="rv"><h3>We review you</h3><p>Our team checks your ID, CV or documents and runs a background check.</p></li>
+        <li class="rv"><h3>Get matched</h3><p>We assign bookings by service, area and the shifts you chose, and confirm with you directly.</p></li>
+        <li class="rv"><h3>Do the job, get paid</h3><p>Customers pay Synsyma and we pay you for the jobs you complete.</p></li>
+      </ol>
+    </div>
+  </section>
+
+
+  <!-- ============ SERVICES ============ -->
+  <section id="services" aria-labelledby="services-h">
+    <div class="wrap">
+      <div class="head rv"><span class="kicker">Work we offer</span><h2 id="services-h">The kinds of work you can take on</h2><p>Pick the categories you do best. Customers book them in the Synsyma app, and we match the jobs to you.</p></div>
+      <div class="svc-grid" id="svc-grid" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section id="about" aria-labelledby="about-h">
+    <div class="wrap">
+      <div class="about-grid">
+        <div class="rv">
+          <div class="head"><span class="kicker">About us</span><h2 id="about-h">Home services you can actually rely on</h2></div>
+          <div class="about-copy" style="margin-top:18px;color:var(--dim);font-size:17px">
+            <p>Synsyma connects people who need work done at home or at the office with contractors who do it well.</p>
+            <p>We review every contractor by hand, show the price up front, and keep a real team on hand to help when something needs sorting out.</p>
+            <p>We serve customers in Canada, the United States and the United Kingdom, with more services added all the time.</p>
+          </div>
+        </div>
+        <figure class="about-img rv"><img src="img/lawn.webp" width="1200" height="960" loading="lazy" decoding="async" alt="A Synsyma contractor mowing a neat lawn in front of a house" /><figcaption>Cleaning, repairs, outdoors and more</figcaption></figure>
+      </div>
+      <div class="vals3"><div class="val rv"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="m9 12 2 2 4-4"/></svg></span><div><h3>Reviewed contractors</h3><p>Companies and individuals are checked by our team before they take a booking.</p></div></div><div class="val rv"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.4"/></svg></span><div><h3>Clear pricing</h3><p>Prices are shown in the app, with Premium and Regular options side by side.</p></div></div><div class="val rv"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></span><div><h3>Real support</h3><p>Message our team in the app, or call or email us whenever you need a hand.</p></div></div></div>
+    </div>
+  </section>
+
+  <!-- ============ DOWNLOAD ============ -->
+  <section class="dl-band" id="download" aria-labelledby="dl-h">
+    <div class="wrap dl-grid">
+      <div class="rv">
+        <div class="head"><span class="kicker">For customers</span><h2 id="dl-h">Need a service? Get the app</h2><p>Customers use the Synsyma app to browse services, see the price, book and chat with our team.</p></div>
+        <div class="stores ">
+          <a class="store" data-store="ios" href="#download" aria-label="Download on the App Store"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10.5 18.5h3"/></svg><span><small>Download on the</small><strong>App Store</strong></span></a>
+          <a class="store" data-store="android" href="#download" aria-label="Get it on Google Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.9l14-8.5a1 1 0 0 0 0-1.8l-14-8.5A1 1 0 0 0 5 3.5z" fill="url(#pg)"/><defs><linearGradient id="pg" x1="5" y1="3" x2="21" y2="21" gradientUnits="userSpaceOnUse"><stop stop-color="#00C2FF"/><stop offset=".5" stop-color="#8EF500"/><stop offset="1" stop-color="#FFC400"/></linearGradient></defs></svg><span><small>Get it on</small><strong>Google Play</strong></span></a>
+        </div>
+      </div>
+      <div class="dl-art"><img class="mascot m-dl" src="img/cleaner.webp" width="584" height="900" loading="lazy" alt="" /><div class="phone" aria-hidden="true"><div class="screen"><div class="notch"></div><div class="m-top"><span class="m-av"></span><span class="m-bell"></span></div>
+          <div class="m-h">What Services are you<br>looking for?</div>
+          <div class="m-search">&#128269;&nbsp; Search...</div>
+          <p class="m-sec">Category</p>
+          <div class="m-cats"><div class="m-cat"><span class="m-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8z"/><path d="M19 15l.9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9z"/></svg></span>Cleaning &amp; Sanitation</div><div class="m-cat"><span class="m-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18v3h3l6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg></span>Technical &amp; Repairs</div><div class="m-cat"><span class="m-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></span>Property Upkeep</div><div class="m-cat"><span class="m-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.4"/></svg></span>More</div></div></div></div></div>
+    </div>
+  </section>
+
   <!-- ============ CONTACT ============ -->
-  <section id="contact" aria-labelledby="contact-h" style="padding-top:0">
+  <section id="contact" aria-labelledby="contact-h">
     <div class="wrap">
       <div class="head rv"><span class="kicker">Contact us</span><h2 id="contact-h">We are here to help</h2><p>Reach our team by phone, email or WhatsApp. If you have the app, the fastest way is the chat in the app.</p></div>
       <div class="contact-grid" id="contacts" aria-live="polite"></div>
       <p class="contact-note" id="contact-note"></p>
+      <div class="socials" id="socials" aria-label="Our social media" hidden></div>
     </div>
   </section>
 
@@ -614,9 +675,9 @@ fieldset { margin: 0; padding: 0; border: 0; min-width: 0; }
 
 <footer>
   <div class="wrap foot">
-    <div><a class="brand" href="#top"><img src="img/logo.png" width="38" height="38" alt="" class="logo" /> Synsyma</a><p>Trusted home services in Canada, the United States and the United Kingdom.</p></div>
+    <div><a class="brand" href="#top"><img src="img/logo.png" width="200" alt="Synsyma" class="logo" /></a><p>Trusted facility services in Canada, the United States and the United Kingdom.</p><div class="socials" id="foot-socials" aria-label="Our social media" hidden></div></div>
     <div><h4>Company</h4><ul><li><a href="#about">About us</a></li><li><a href="#services">Services</a></li><li><a href="#contact">Contact us</a></li></ul></div>
-    <div><h4>Get started</h4><ul><li><a href="#download">Download the app</a></li><li><a href="#join">Apply to join</a></li><li><a href="#how">How it works</a></li></ul></div>
+    <div><h4>Get started</h4><ul><li><a href="#download">Download the app</a></li><li><a href="#join">Apply to join</a></li><li><a href="#how">How it works</a></li><li><a href="training.html">Training</a></li></ul></div>
     <div><h4>Legal</h4><ul id="legal-links"><li><a href="#delete-account">Delete your account</a></li></ul></div>
   </div>
   <div class="wrap legal"><span>&copy; <span id="year"></span> Synsyma. All rights reserved.</span><span>Canada &middot; United States &middot; United Kingdom</span></div>
@@ -671,7 +732,7 @@ fieldset { margin: 0; padding: 0; border: 0; min-width: 0; }
   var links = $$('#menu a[href^="#"]:not(.btn)')
   if ('IntersectionObserver' in window) {
     var so = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('href') === '#' + e.target.id) }) }) }, { rootMargin: '-45% 0px -50% 0px' })
-    ;['services', 'about', 'download', 'contact'].forEach(function (id) { var s = document.getElementById(id); if (s) so.observe(s) })
+    ;['how', 'services', 'about', 'download', 'contact'].forEach(function (id) { var s = document.getElementById(id); if (s) so.observe(s) })
   }
 
   /* ---------- app store buttons ---------- */
@@ -759,6 +820,41 @@ fieldset { margin: 0; padding: 0; border: 0; min-width: 0; }
     .then(function (j) { var rows = (j && j.data) || []; if (rows.length) renderContacts(rows); else contactsFallback() })
     .catch(contactsFallback)
 
+  /* ---------- social links (live from the admin; hidden until at least one is on) ---------- */
+  // Brand marks: Simple Icons (CC0)
+  var BRAND = {
+      "facebook": "M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z",
+      "instagram": "M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077",
+      "x": "M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z",
+      "tiktok": "M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z",
+      "linkedin": "M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z",
+      "youtube": "M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z",
+      "telegram": "M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"
+  }
+  var BRAND_NAME = { facebook: 'Facebook', instagram: 'Instagram', x: 'X', tiktok: 'TikTok', linkedin: 'LinkedIn', youtube: 'YouTube', telegram: 'Telegram' }
+  var BRAND_ORDER = ['facebook', 'instagram', 'x', 'tiktok', 'linkedin', 'youtube', 'telegram', 'other']
+  function renderSocials(rows) {
+    rows = rows.filter(function (c) { return c && typeof c.url === 'string' && /^https:\/\//i.test(c.url) })
+      .sort(function (a, b) { return BRAND_ORDER.indexOf(a.type) - BRAND_ORDER.indexOf(b.type) })
+    ;['#socials', '#foot-socials'].forEach(function (sel, i) {
+      var box = $(sel); if (!box) return
+      box.innerHTML = ''
+      rows.forEach(function (c) {
+        var name = c.label || BRAND_NAME[c.type] || 'Link'
+        var a = el('a', { href: c.url, target: '_blank', rel: 'noopener noreferrer', 'aria-label': name, title: name })
+        if (BRAND[c.type]) a.innerHTML = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="' + BRAND[c.type] + '"/></svg>'
+        else { a.className = 'txt'; a.textContent = name }
+        box.append(a)
+      })
+      if (i === 0 && rows.length) box.insertBefore(el('span', { class: 'follow', text: 'Follow us' }), box.firstChild)
+      box.hidden = !rows.length
+    })
+  }
+  fetch(API + '/public/social-links', { headers: { Accept: 'application/json' } })
+    .then(function (r) { if (!r.ok) throw new Error(); return r.json() })
+    .then(function (j) { renderSocials((j && j.data) || []) })
+    .catch(function () {})
+
   /* ---------- application form ---------- */
   /* ---------- regions ---------- */
   var R = {
@@ -793,12 +889,69 @@ fieldset { margin: 0; padding: 0; border: 0; min-width: 0; }
   }
   country.addEventListener('change', syncCountry)
 
+  /* ---------- address search ---------- */
+  var plain = function (s) { return String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim() }
+  var aIn = $('#addr_search'), aList = $('#addr-list'), aHint = $('#addr-hint'), aItems = [], aActive = -1, aTimer, aCtl = null
+  function aClose() { aList.hidden = true; aIn.setAttribute('aria-expanded', 'false'); aActive = -1 }
+  function aNote(t) { aList.innerHTML = ''; aList.append(el('li', { class: 'note', role: 'presentation', text: t })); aList.hidden = false; aIn.setAttribute('aria-expanded', 'true') }
+  function aRender() {
+    aList.innerHTML = ''
+    aItems.forEach(function (a, i) {
+      var li = el('li', { role: 'option', id: 'addr-opt-' + i, text: a.label })
+      li.addEventListener('mousedown', function (ev) { ev.preventDefault() })
+      li.addEventListener('click', function () { aPick(a) })
+      aList.append(li)
+    })
+    aList.hidden = false; aIn.setAttribute('aria-expanded', 'true')
+  }
+  function aPick(a) {
+    var c = a.country || country.value
+    if (c !== country.value && R[c]) { country.value = c; syncCountry() }
+    $('#address_line1').value = a.address_line1 || ''
+    $('#city').value = a.city || ''
+    var m = R[country.value].filter(function (r) { return plain(r) === plain(a.region) })[0]
+    region.value = m || ''
+    var pc = String(a.postal_code || '').toUpperCase()
+    $('#postal_code').value = POSTAL[country.value].test(pc) ? pc : ''
+    aHint.textContent = 'Filled from: ' + a.label + '. Check the details below and add your unit or suite if you have one.'
+    aIn.value = ''; aItems = []; aClose()
+    ;['address_line1', 'city', 'region', 'postal_code'].forEach(function (k) { setErr(k, '') })
+  }
+  function aRun(q) {
+    if (aCtl) aCtl.abort()
+    var mine = aCtl = ('AbortController' in window) ? new AbortController() : null
+    fetch(API + '/admin/public/join/address-search?q=' + encodeURIComponent(q) + '&country=' + encodeURIComponent(country.value), { headers: { Accept: 'application/json' }, signal: mine ? mine.signal : undefined })
+      .then(function (r) { if (!r.ok) throw new Error('bad'); return r.json() })
+      .then(function (j) { aItems = (j && j.data) || []; aActive = -1; if (aItems.length) aRender(); else aNote('No matches. Check the spelling, or fill in the fields below.') })
+      .catch(function (err) { if (err && err.name === 'AbortError') return; aItems = []; aNote("Address search isn't available right now. Fill in the fields below.") })
+  }
+  aIn.addEventListener('input', function () {
+    clearTimeout(aTimer)
+    var q = aIn.value.trim()
+    if (q.length < 3) { aItems = []; aClose(); return }
+    aTimer = setTimeout(function () { aRun(q) }, 350)
+  })
+  aIn.addEventListener('keydown', function (ev) {
+    if (ev.key === 'Enter') { ev.preventDefault(); if (!aList.hidden && aItems[aActive]) aPick(aItems[aActive]); return }
+    if (ev.key === 'Escape') { aClose(); return }
+    if (aList.hidden || !aItems.length) return
+    if (ev.key === 'ArrowDown' || ev.key === 'ArrowUp') {
+      ev.preventDefault()
+      aActive = (aActive + (ev.key === 'ArrowDown' ? 1 : -1) + aItems.length) % aItems.length
+      $$('#addr-list li').forEach(function (li, i) { li.classList.toggle('on', i === aActive) })
+      aIn.setAttribute('aria-activedescendant', 'addr-opt-' + aActive)
+    }
+  })
+  aIn.addEventListener('blur', function () { setTimeout(aClose, 120) })
+  country.addEventListener('change', function () { aIn.value = ''; aItems = []; aClose() })
+
   /* ---------- type switch ---------- */
   function type() { return $('input[name=type]:checked').value }
   function syncType() {
     var company = type() === 'company'
     $('#name-label').textContent = company ? 'Business name' : 'Full name'
     $('#contact-wrap').hidden = !company
+    $('#shifts-box').hidden = company
     $('#name').setAttribute('autocomplete', company ? 'organization' : 'name')
     buildDocs()
   }
@@ -809,7 +962,7 @@ fieldset { margin: 0; padding: 0; border: 0; min-width: 0; }
     var c = country.value
     var sel = el('select', { 'aria-label': LABEL[c][0] + ' for this area' }); options(sel, R[c], LABEL[c][0])
     if (region.value) sel.value = region.value
-    var city = el('input', { type: 'text', maxlength: '80', placeholder: 'City (empty = whole area)', 'aria-label': 'City for this area' })
+    var city = el('input', { type: 'text', maxlength: '80', placeholder: 'What city would you like to work in? (empty = whole area)', 'aria-label': 'City you would like to work in' })
     var x = el('button', { type: 'button', class: 'x', 'aria-label': 'Remove this area', text: '×' })
     var row = el('div', { class: 'area' }, [sel, city, x])
     x.addEventListener('click', function () { row.remove() })
@@ -818,17 +971,20 @@ fieldset { margin: 0; padding: 0; border: 0; min-width: 0; }
   $('#add-area').addEventListener('click', function () { if ($$('#areas .area').length < 30) addArea() })
 
   /* ---------- documents ---------- */
-  var files = { id: null, insurance: null, licence: null }
+  var files = { id: null, cv: null, insurance: null, licence: null }
   function buildDocs() {
     var slots = [
       ['id', type() === 'individual' ? 'Government-approved photo ID (required)' : 'Government-approved photo ID of the owner (required)'],
+      ['cv', 'CV / résumé (required, PDF or Word)'],
       ['insurance', 'Insurance certificate (optional)'],
       ['licence', 'Business licence (optional)']
     ]
     var ul = $('#docs'); ul.innerHTML = ''
     slots.forEach(function (s) {
       var key = s[0]
-      var input = el('input', { type: 'file', accept: 'image/jpeg,image/png,application/pdf', class: 'sr' })
+      if (key === 'cv' && type() !== 'individual') { files.cv = null; return } // companies are not asked for a CV
+      var isCv = key === 'cv'
+      var input = el('input', { type: 'file', accept: isCv ? 'application/pdf,.doc,.docx,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document' : 'image/jpeg,image/png,application/pdf', class: 'sr' })
       var label = el('label', { class: 'btn btn-small', style: 'margin:0;cursor:pointer' }, [files[key] ? 'Change' : 'Choose file', input])
       var name = el('small', { class: 'fn', text: files[key] ? files[key].name : '' })
       if (!files[key]) name.hidden = true
@@ -837,7 +993,9 @@ fieldset { margin: 0; padding: 0; border: 0; min-width: 0; }
         setErr('documents', '')
         if (!f) return
         if (f.size > 5 * 1024 * 1024) { input.value = ''; return setErr('documents', 'Each file must be 5 MB or smaller.') }
-        if (['image/jpeg', 'image/png', 'application/pdf'].indexOf(f.type) < 0) { input.value = ''; return setErr('documents', 'Use JPG, PNG or PDF files.') }
+        if (isCv) {
+          if (!/\.(pdf|docx?)$/i.test(f.name)) { input.value = ''; return setErr('documents', 'Use a PDF, DOC or DOCX file for the CV.') }
+        } else if (['image/jpeg', 'image/png', 'application/pdf'].indexOf(f.type) < 0) { input.value = ''; return setErr('documents', 'Use JPG, PNG or PDF files.') }
         files[key] = f; name.textContent = f.name; name.hidden = false; label.firstChild.nodeValue = 'Change'
       })
       ul.append(el('li', {}, [el('span', { class: 'dl', text: s[1] }), label, name]))
@@ -884,6 +1042,8 @@ fieldset { margin: 0; padding: 0; border: 0; min-width: 0; }
     if (!$$('input[name=category]:checked').length) e.category_ids = 'Choose at least one service.'
     if ($$('#areas .area').some(function (r) { return $('input', r).value.trim() && !$('select', r).value })) e.areas = 'Choose the ' + LABEL[c][0].toLowerCase() + ' for each area.'
     if (!files.id) e.documents = 'Upload a government-approved photo ID.'
+    else if (type() === 'individual' && !files.cv) e.documents = 'Upload your CV.'
+    if (!company && !$$('input[name=shift]:checked').length) e.shifts = 'Choose at least one shift.'
     if (!val('id_type')) e.id_type = 'Choose the type of ID.'
     var socErr = ''
     ;['instagram', 'facebook', 'linkedin', 'x', 'website'].forEach(function (k) { var v = ($('#soc_' + k).value || '').trim(); if (v && !/^https?:\/\/\S+\.\S+/i.test(v)) socErr = 'Social links must start with https:// (check ' + k + ').' })
@@ -893,7 +1053,7 @@ fieldset { margin: 0; padding: 0; border: 0; min-width: 0; }
     if (!$('#agreed').checked) e.agreed = 'Please confirm the details are correct.'
     return e
   }
-  var KEYS = ['name', 'contact_name', 'email', 'phone', 'address_line1', 'city', 'region', 'postal_code', 'category_ids', 'areas', 'documents', 'agreed', 'tax_number', 'about', 'id_type', 'social_links', 'background_consent', 'tax_ack']
+  var KEYS = ['name', 'contact_name', 'email', 'phone', 'address_line1', 'city', 'region', 'postal_code', 'category_ids', 'areas', 'documents', 'agreed', 'tax_number', 'about', 'id_type', 'social_links', 'background_consent', 'tax_ack', 'shifts']
   function showErrors(e) {
     KEYS.forEach(function (k) { setErr(k, e[k] || '') })
     var first = $$('.err').filter(function (p) { return p.textContent })[0]
@@ -916,12 +1076,13 @@ fieldset { margin: 0; padding: 0; border: 0; min-width: 0; }
     if (val('tax_number')) fd.append('tax_number', val('tax_number'))
     if (val('about')) fd.append('about', val('about'))
     $$('input[name=category]:checked').forEach(function (i) { fd.append('category_ids[]', i.value) })
+    if (!company) $$('input[name=shift]:checked').forEach(function (i) { fd.append('shifts[]', i.value) })
     $$('#areas .area').forEach(function (r, n) {
       var reg = $('select', r).value; if (!reg) return
       fd.append('areas[' + n + '][region]', reg); fd.append('areas[' + n + '][city]', $('input', r).value.trim())
     })
     var d = 0
-    ;['id', 'insurance', 'licence'].forEach(function (k) { if (files[k]) { fd.append('documents[' + d + '][kind]', k); fd.append('documents[' + d + '][file]', files[k]); d++ } })
+    ;['id', 'cv', 'insurance', 'licence'].forEach(function (k) { if (files[k] && (k !== 'cv' || !company)) { fd.append('documents[' + d + '][kind]', k); fd.append('documents[' + d + '][file]', files[k]); d++ } })
     if (ref) fd.append('ref', ref)
     fd.append('id_type', val('id_type'))
     ;['instagram', 'facebook', 'linkedin', 'x', 'website'].forEach(function (k) { var v = ($('#soc_' + k).value || '').trim(); if (v) fd.append('social_links[' + k + ']', v) })
@@ -936,7 +1097,7 @@ fieldset { margin: 0; padding: 0; border: 0; min-width: 0; }
         if (res.ok) { $('#panel').classList.add('is-done'); $('#panel').scrollIntoView({ block: 'start', behavior: 'smooth' }); return }
         var fields = {}, errs = (res.body && res.body.errors) || {}
         Object.keys(errs).forEach(function (k) {
-          var key = k.indexOf('documents') === 0 ? 'documents' : k.indexOf('areas') === 0 ? 'areas' : k.indexOf('social_links') === 0 ? 'social_links' : k
+          var key = k.indexOf('documents') === 0 ? 'documents' : k.indexOf('areas') === 0 ? 'areas' : k.indexOf('social_links') === 0 ? 'social_links' : k.indexOf('shifts') === 0 ? 'shifts' : k
           fields[key] = [].concat(errs[k])[0]
         })
         if (Object.keys(fields).length) showErrors(fields)
