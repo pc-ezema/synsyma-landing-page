@@ -22,8 +22,8 @@
     href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@500;600;700&display=swap"
     rel="stylesheet" />
   <script>document.documentElement.classList.remove('no-js')</script>
-  <!-- <base href="http://localhost/synsyma/site/"> -->
-  <base href="https://synsyma.com">
+  <base href="http://localhost/synsyma/site/">
+  <!-- <base href="https://synsyma.com"> -->
   <style>
     :root {
       --navy: #011751;
@@ -2743,19 +2743,24 @@
 
             <fieldset>
               <legend>Documents</legend>
-              <div style="margin-bottom:14px"><label for="id_type">Type of ID</label><select id="id_type"
+              <div style="margin-bottom:14px"><label for="id_type">Government-approved ID</label><select id="id_type"
                   name="id_type">
                   <option value="" disabled selected>Choose</option>
                   <option value="passport">Passport</option>
                   <option value="drivers_licence">Driver's licence</option>
                   <option value="national_id">National ID card</option>
+                  <option value="citizenship_certificate">Citizenship certificate</option>
+                  <option value="pr_card">PR card (permanent resident)</option>
+                  <option value="study_permit">Study permit</option>
+                  <option value="work_permit">Work permit</option>
+                  <option value="refugee_clearance">Refugee clearance</option>
                 </select>
                 <p class="err" data-err="id_type"></p>
               </div>
               <ul class="docs" id="docs"></ul>
               <p class="err" data-err="documents"></p>
-              <p class="hint">A government-approved photo ID is required. It must be valid and not expired. JPG, PNG or
-                PDF, up to 5 MB each. Only our review team can see these.</p>
+              <p class="hint">Choose one government-approved ID and upload it. It must be valid and not expired. JPG, PNG or PDF,
+                up to 5 MB each. Only our review team can see these.</p>
             </fieldset>
 
             <fieldset>
@@ -3419,10 +3424,10 @@
           if (!POSTAL[c].test(val('postal_code').toUpperCase())) e.postal_code = 'Enter a valid code for this country.'
           if (!$$('input[name=category]:checked').length) e.category_ids = 'Choose at least one service.'
           if ($$('#areas .area').some(function (r) { return $('input', r).value.trim() && !$('select', r).value })) e.areas = 'Choose the ' + LABEL[c][0].toLowerCase() + ' for each area.'
-          if (!files.id) e.documents = 'Upload a government-approved photo ID.'
+          if (!files.id) e.documents = 'Upload the government-approved ID you chose above.'
           else if (type() === 'individual' && !files.cv) e.documents = 'Upload your CV.'
           if (!company && !$$('input[name=shift]:checked').length) e.shifts = 'Choose at least one shift.'
-          if (!val('id_type')) e.id_type = 'Choose the type of ID.'
+          if (!val('id_type')) e.id_type = 'Choose a government-approved ID.'
           var socErr = ''
             ;['instagram', 'facebook', 'linkedin', 'x', 'website'].forEach(function (k) { var v = ($('#soc_' + k).value || '').trim(); if (v && !/^https?:\/\/\S+\.\S+/i.test(v)) socErr = 'Social links must start with https:// (check ' + k + ').' })
           if (socErr) e.social_links = socErr
